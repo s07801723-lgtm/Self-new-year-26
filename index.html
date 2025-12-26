@@ -1,0 +1,217 @@
+<script
+  async="async"
+  data-cfasync="false"
+  src="//pl28180421.effectivegatecpm.com/127f6a74455c8e74b6edd84d1f07ea03/invoke.js"
+></script>
+<div id="container-127f6a74455c8e74b6edd84d1f07ea03"></div>
+
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Cinematic Magic 2026 | Anshu Triwedi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Cinzel:wght@700&family=Hind:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+    <style>
+        :root { --p: #ff0080; --s: #7928ca; --gold: #ffd700; }
+        body, html { margin: 0; padding: 0; background: #000; color: white; font-family: 'Poppins', sans-serif; overflow-x: hidden; scroll-behavior: smooth; }
+        
+        #fwCanvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+
+        /* 🚀 4-Sided Neon Borders */
+        .border-side { position: fixed; background: linear-gradient(90deg, var(--p), var(--s), var(--p)); z-index: 2000; overflow: hidden; display: flex; box-shadow: 0 0 15px var(--p); }
+        .top-b { top: 0; width: 100%; height: 20px; }
+        .bottom-b { bottom: 0; width: 100%; height: 20px; }
+        .m-text { display: inline-block; white-space: nowrap; animation: scrollH 15s linear infinite; font-weight: 600; font-size: 12px; line-height: 20px; color: #fff; text-transform: uppercase; letter-spacing: 2px; }
+        @keyframes scrollH { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+        /* 🎬 Cinematic 3D Magic Intro */
+        #cinematic-overlay { 
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%; 
+            background: radial-gradient(circle, #1a1a1a, #000); 
+            z-index: 5000; display: flex; flex-direction: column; justify-content: center; align-items: center; cursor: pointer;
+        }
+        .intro-text { 
+            font-family: 'Cinzel', serif; font-size: 2.5rem; text-align: center;
+            background: linear-gradient(to bottom, #fff, #888);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            text-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            animation: cinematicPulse 3s infinite;
+        }
+        @keyframes cinematicPulse { 0%, 100% { transform: scale(1); filter: brightness(1); } 50% { transform: scale(1.05); filter: brightness(1.5); } }
+
+        /* 💎 Unique 3D Name (Elegant & Slim) */
+        .magic-name-3d {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            color: #fff;
+            text-align: center;
+            margin-top: 20px;
+            text-shadow: 0 1px 0 #ccc, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9, 0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3), 0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2), 0 20px 20px rgba(0,0,0,.15), 0 0 20px var(--p);
+            animation: nameFloat 3s ease-in-out infinite;
+            min-height: 80px;
+        }
+        @keyframes nameFloat { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-10px) rotate(2deg); } }
+
+        /* 📱 Premium Slider UI */
+        .wrapper { position: relative; z-index: 100; width: 100%; max-width: 420px; margin: 0 auto; padding: 40px 20px; display: flex; flex-direction: column; gap: 20px; }
+        .card { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(20px); border-radius: 30px; padding: 25px; border: 1px solid rgba(255,255,255,0.1); text-align: center; box-shadow: 0 25px 50px rgba(0,0,0,0.6); }
+        
+        .hindi-msg { font-family: 'Hind', sans-serif; font-size: 1rem; color: var(--gold); margin-bottom: 20px; line-height: 1.5; font-weight: bold; border-bottom: 1px solid rgba(255,215,0,0.2); padding-bottom: 15px; }
+        
+        .input-box-container { margin-top: 10px; }
+        .name-input { width: 90%; padding: 12px; border-radius: 50px; border: 1px solid var(--p); background: rgba(0,0,0,0.6); color: #fff; text-align: center; font-size: 1rem; outline: none; transition: 0.3s; }
+        .name-input:focus { box-shadow: 0 0 15px var(--p); border-color: #fff; }
+
+        .display-box { width: 100%; height: 240px; background: #000; border-radius: 20px; border: 1.5px solid var(--p); overflow: hidden; display: flex; align-items: center; justify-content: center; margin: 20px 0; }
+        img, video { width: 100%; height: 100%; object-fit: cover; }
+
+        .btn { background: linear-gradient(45deg, var(--p), var(--s)); border: none; color: white; padding: 14px; border-radius: 50px; font-weight: bold; width: 100%; cursor: pointer; font-size: 0.9rem; margin: 6px 0; text-transform: uppercase; letter-spacing: 1px; }
+
+        .anshu-tag { background: rgba(0,0,0,0.9); border: 1px solid var(--p); padding: 15px; border-radius: 20px; color: #fff; font-weight: bold; text-align: center; box-shadow: 0 0 20px rgba(255,0,128,0.2); margin-bottom: 50px; font-size: 0.85rem; }
+
+        #qrDiv { display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #fff; padding: 20px; border-radius: 20px; z-index: 6000; text-align: center; color: #000; }
+    </style>
+</head>
+<body>
+
+    <canvas id="fwCanvas"></canvas>
+
+    <div class="border-side top-b"><div class="m-text">✨ 2026 MAGIC 🥂 WELCOME NEW YEAR 🎆 AN SHU TRIWEDI ✨ 2026 MAGIC 🥂 WELCOME NEW YEAR 🎆</div></div>
+    <div class="border-side bottom-b"><div class="m-text">🔥 BYE BYE 2025 🔥 WELCOME 2026 🔥 BYE BYE 2025 🔥 WELCOME 2026 🔥</div></div>
+
+    <div id="cinematic-overlay" onclick="launchMagic()">
+        <div class="intro-text" id="introText">BYE BYE<br><span style="font-size: 4rem; color: #ff0055;">2025</span></div>
+        <div style="margin-top: 30px; color: var(--gold); letter-spacing: 3px; font-size: 0.8rem; font-weight: bold; animation: scrollH 2s infinite alternate;">TAP TO SEE MAGIC</div>
+    </div>
+
+    <div class="wrapper">
+        <div class="magic-name-3d" id="magicName">HAPPY NEW YEAR 2026</div>
+
+        <div class="card">
+            <div class="hindi-msg">
+                नया साल मुबारक हो!<br>
+                श्री अंशु त्रिवेदी जी और उनके परिवार द्वारा आशीर्वाद मंगलमय हो।
+            </div>
+
+            <div class="input-box-container">
+                <input type="text" id="userName" class="name-input" placeholder="Type your Name magically..." oninput="update3D(this)">
+            </div>
+            
+            <div class="display-box" id="mediaBox">
+                <p style="color: #444; font-size: 0.8rem;">Click button to add Photo/Video 🎇</p>
+            </div>
+            
+            <input type="file" id="mediaUpload" hidden onchange="handleMedia(this)">
+            <button class="btn" onclick="document.getElementById('mediaUpload').click()">📸 ADD MEDIA</button>
+            <button class="btn" onclick="generateQR()">📱 GET APP QR</button>
+            <button class="btn" style="background:#25D366" onclick="shareWA()">🚀 SEND TO WHATSAPP</button>
+        </div>
+
+        <div class="anshu-tag" onclick="window.location.href='tel:8210422848'">
+            <span style="color:var(--p)">Developed by</span><br>
+            Mr Anshu Triwedi<br>
+            📞 8210422848
+        </div>
+    </div>
+
+    <div id="qrDiv" onclick="this.style.display='none'">
+        <b>SCAN TO OPEN</b><br>
+        <canvas id="qrCode"></canvas>
+    </div>
+
+    <audio id="bgMusic" loop><source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"></audio>
+
+    <script>
+        const canvas = document.getElementById('fwCanvas');
+        const ctx = canvas.getContext('2d');
+        let parts = [];
+        let stars = [];
+
+        function launchMagic() {
+            const intro = document.getElementById('introText');
+            intro.innerHTML = "WELCOME<br><span style='font-size: 4rem; color: #00ff88;'>2026</span>";
+            intro.style.transition = "1s";
+            
+            setTimeout(() => {
+                document.getElementById('bgMusic').play();
+                document.getElementById('cinematic-overlay').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('cinematic-overlay').style.display = 'none';
+                }, 1000);
+            }, 1500);
+
+            resize();
+            for(let i=0; i<15; i++) stars.push({x: Math.random()*canvas.width, y: Math.random()*canvas.height, v: Math.random()*2+1});
+            animate();
+        }
+
+        function update3D(el) {
+            const target = document.getElementById('magicName');
+            target.innerHTML = el.value.trim() ? el.value.toUpperCase() : "HAPPY NEW YEAR 2026";
+        }
+
+        function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+
+        function animate() {
+            ctx.fillStyle = 'rgba(0,0,0,0.2)';
+            ctx.fillRect(0,0,canvas.width, canvas.height);
+            
+            // Magical Flying 2026
+            ctx.fillStyle = "rgba(255, 215, 0, 0.15)";
+            ctx.font = "bold 18px Cinzel";
+            stars.forEach(s => {
+                ctx.fillText("2026", s.x, s.y);
+                s.y -= s.v;
+                if(s.y < -20) s.y = canvas.height + 20;
+            });
+
+            if(Math.random() < 0.08) spawnFw();
+            parts.forEach((p,i) => {
+                p.x += p.vx; p.y += p.vy; p.vy += 0.08; p.a -= 0.015;
+                ctx.globalAlpha = p.a; ctx.fillStyle = p.c;
+                ctx.fillRect(p.x, p.y, 3, 3);
+                if(p.a <= 0) parts.splice(i,1);
+            });
+            requestAnimationFrame(animate);
+        }
+
+        function spawnFw() {
+            const x = Math.random()*canvas.width, y = Math.random()*canvas.height/2;
+            const c = `hsl(${Math.random()*360},100%,60%)`;
+            for(let i=0; i<40; i++) parts.push({x,y,vx:(Math.random()-0.5)*10, vy:(Math.random()-0.5)*10, a:1, c});
+        }
+
+        function handleMedia(input) {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                const box = document.getElementById('mediaBox');
+                box.innerHTML = input.files[0].type.startsWith('image') ? `<img src="${e.target.result}">` : `<video src="${e.target.result}" autoplay loop controls></video>`;
+            };
+            reader.readAsDataURL(input.files[0]);
+        }
+
+        function generateQR() {
+            document.getElementById('qrDiv').style.display = 'block';
+            new QRious({ element: document.getElementById('qrCode'), value: window.location.href, size: 200 });
+        }
+
+        function shareWA() {
+            const n = document.getElementById('userName').value || "Mr Anshu Triwedi";
+            const msg = encodeURIComponent("🎆 " + n + " ne aapke liye MAGIC bheja hai! 🥂\nCheck karein: " + window.location.href);
+            window.open('https://wa.me/?text=' + msg);
+        }
+
+        window.onresize = resize;
+    </script>
+</body>
+</html>
+
+<script
+  async="async"
+  data-cfasync="false"
+  src="//pl28180421.effectivegatecpm.com/127f6a74455c8e74b6edd84d1f07ea03/invoke.js"
+></script>
+<div id="container-127f6a74455c8e74b6edd84d1f07ea03"></div>
